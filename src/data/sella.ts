@@ -58,6 +58,14 @@ export const scheduleData: DaySchedule[] = [
     headerColor: "bg-green-100",
     activities: [
       {
+        time: "8:00 – 9:00",
+        startHour: 8,
+        endHour: 9,
+        title: "Meditazione e journaling",
+        description: "Per chi vuole, prima di colazione",
+        type: "social",
+      },
+      {
         time: "9:00 – 12:30",
         startHour: 9,
         endHour: 12.5,
@@ -115,6 +123,14 @@ export const scheduleData: DaySchedule[] = [
     headerColor: "bg-orange-100",
     activities: [
       {
+        time: "8:00 – 9:00",
+        startHour: 8,
+        endHour: 9,
+        title: "Meditazione e journaling",
+        description: "Per chi vuole, prima di colazione",
+        type: "social",
+      },
+      {
         time: "9:30 – 10:00",
         startHour: 9.5,
         endHour: 10,
@@ -171,6 +187,14 @@ export const scheduleData: DaySchedule[] = [
     color: "bg-purple-50 border-purple-200",
     headerColor: "bg-purple-100",
     activities: [
+      {
+        time: "8:00 – 9:00",
+        startHour: 8,
+        endHour: 9,
+        title: "Meditazione e journaling",
+        description: "Per chi vuole, prima di colazione",
+        type: "social",
+      },
       {
         time: "9:00 – 12:00",
         startHour: 9,
