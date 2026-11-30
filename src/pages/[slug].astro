@@ -43,7 +43,7 @@ const remoteOrigins = heroSrc.startsWith("https://") ? [new URL(heroSrc).origin]
       <p><span class="font-semibold">{edition.status.label}.</span> <span class="[&_a]:underline" set:html={edition.status.html} /></p>
       {
         edition.registration && (
-          <a href={edition.registration.href} target="_blank" rel="noreferrer" class="btn btn-dark w-fit">
+          <a href={edition.registration.href} target={edition.registration.href.startsWith("http") ? "_blank" : undefined} rel="noreferrer" class="btn btn-dark w-fit">
             {edition.registration.label} →
           </a>
         )

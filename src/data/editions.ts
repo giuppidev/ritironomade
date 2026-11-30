@@ -1,6 +1,7 @@
 import type { DaySchedule } from "./aosta";
 import { scheduleData as bergamoSchedule } from "./aosta";
 import { scheduleData as cesenaticoSchedule } from "./cesenatico";
+import { scheduleData as sellaSchedule } from "./sella";
 import background from "../assets/background.png";
 
 export interface EditionInfoItem {
@@ -62,8 +63,8 @@ export const editions: Edition[] = [
       "28-31 gennaio 2027, Val di Sella (Trento), una casa tutta per noi vicino ad Arte Sella.",
     image: background.src,
     status: {
-      label: "Iscrizioni aperte",
-      html: 'Lasciaci la tua email: <a href="/#partecipa" class="underline">ti avvisiamo appena aprono le iscrizioni</a>.',
+      label: "Iscrizioni chiuse",
+      html: 'Siamo al completo. Se vuoi entrare in lista d\'attesa scrivi a Giuppi: <a href="mailto:info@giuppi.dev" class="underline">info@giuppi.dev</a>.',
     },
     when: {
       title: "dal 28 al 31 gennaio 2027",
@@ -88,10 +89,10 @@ export const editions: Edition[] = [
       title: "Lavoro da remoto, workshop, chiacchiere, esperienze di montagna",
       description: "Unconference, convivialità, natura",
     },
-    schedule: [],
+    schedule: sellaSchedule,
     registration: {
-      label: "Iscriviti al ritiro",
-      href: "https://docs.google.com/forms/d/1BpUHVHnVMoBcRcUDY_Ezl0IYB79WF_DLspaYkSAqsi8/viewform",
+      label: "Scrivi a Giuppi per la lista d'attesa",
+      href: "mailto:info@giuppi.dev?subject=Lista%20d'attesa%20Inverno%2027",
       contactEmail: "info@giuppi.dev",
     },
   },
