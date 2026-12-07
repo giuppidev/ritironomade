@@ -21,7 +21,7 @@ export const scheduleData: DaySchedule[] = [
         startHour: 12.5,
         endHour: 14,
         title: "Pranzo",
-        description: "In autogestione: ci organizziamo anche sul momento",
+        description: "",
         type: "meal",
       },
       {
@@ -44,7 +44,7 @@ export const scheduleData: DaySchedule[] = [
         time: "21:00 – 23:00",
         startHour: 21,
         endHour: 23,
-        title: "Presentazioni davanti al camino",
+        title: "Presentazioni",
         description: "",
         type: "social",
       },
@@ -93,8 +93,8 @@ export const scheduleData: DaySchedule[] = [
         time: "18:00 – 19:30",
         startHour: 18,
         endHour: 19.5,
-        title: "Seggiovia pitch",
-        description: "L'elevator pitch, ma in montagna: 4 progetti, 5 min di pitch + 15 min di domande e feedback",
+        title: "Cordata pitch",
+        description: "4 progetti, 5 min di pitch + 15 min di domande e feedback",
         type: "work",
       },
       {
