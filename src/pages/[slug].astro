@@ -7,7 +7,7 @@ import Header from "../components/Header.astro";
 import Media from "../components/Media.astro";
 import { editions, type Edition } from "../data/editions";
 import { editionMedia } from "../data/media";
-import { activityLabels, sortedActivities, typicalDay } from "../data/retreat";
+import { sortedActivities, typicalDay } from "../data/retreat";
 import Layout from "../layouts/Layout.astro";
 
 export function getStaticPaths() {
@@ -43,7 +43,7 @@ const remoteOrigins = heroSrc.startsWith("https://") ? [new URL(heroSrc).origin]
       <p><span class="font-semibold">{edition.status.label}.</span> <span class="[&_a]:underline" set:html={edition.status.html} /></p>
       {
         edition.registration && (
-          <a href={edition.registration.href} target="_blank" rel="noreferrer" class="btn btn-dark w-fit">
+          <a href={edition.registration.href} target={edition.registration.href.startsWith("http") ? "_blank" : undefined} rel="noreferrer" class="btn btn-dark w-fit">
             {edition.registration.label} →
           </a>
         )
@@ -91,7 +91,6 @@ const remoteOrigins = heroSrc.startsWith("https://") ? [new URL(heroSrc).origin]
                         <span class="opacity-80">{activity.time.split("–")[0].trim()}</span>
                         <span>
                           {activity.title}
-                          <span class="eyebrow ml-1 !text-[0.6rem] text-[var(--ember)]">{activityLabels[activity.type]}</span>
                           {activity.description && <span class="block opacity-80">{activity.description}</span>}
                         </span>
                       </li>
