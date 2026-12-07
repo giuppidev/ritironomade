@@ -93,8 +93,8 @@ export const scheduleData: DaySchedule[] = [
         time: "18:00 – 19:30",
         startHour: 18,
         endHour: 19.5,
-        title: "Cordata pitch",
-        description: "4 progetti, 5 min di pitch + 15 min di domande e feedback",
+        title: "Pitch in cordata",
+        description: "Nessuno sale da solo: 4 progetti, 5 min di pitch + 15 min di domande e feedback",
         type: "work",
       },
       {
