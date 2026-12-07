@@ -63,7 +63,7 @@ export const scheduleData: DaySchedule[] = [
         endHour: 9,
         title: "Meditazione e journaling",
         description: "Per chi vuole, prima di colazione",
-        type: "social",
+        type: "wellness",
       },
       {
         time: "9:00 – 12:30",
@@ -128,7 +128,15 @@ export const scheduleData: DaySchedule[] = [
         endHour: 9,
         title: "Meditazione e journaling",
         description: "Per chi vuole, prima di colazione",
-        type: "social",
+        type: "wellness",
+      },
+      {
+        time: "9:00 – 9:30",
+        startHour: 9,
+        endHour: 9.5,
+        title: "Colazione",
+        description: "",
+        type: "meal",
       },
       {
         time: "9:30 – 10:00",
@@ -193,7 +201,7 @@ export const scheduleData: DaySchedule[] = [
         endHour: 9,
         title: "Meditazione e journaling",
         description: "Per chi vuole, prima di colazione",
-        type: "social",
+        type: "wellness",
       },
       {
         time: "9:00 – 12:00",
